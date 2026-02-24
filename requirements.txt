@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+torch
+torchvision
+torchaudio
+jupyter
+tensorboard
+tensorflow
+scipy
+ipykernel
